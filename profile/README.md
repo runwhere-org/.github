@@ -18,7 +18,7 @@
   - 提供标准化 `JSON` / `CSV` 开放数据与按国别浏览目录
 - **[`runwhere-org/official-immigration-sources`](https://github.com/runwhere-org/official-immigration-sources)** — 独立维护的 **32 国政府官方移民/签证/劳工/法规门户库**（`CC-BY-4.0` / `MIT`）：
   - 覆盖 6 大政府职能分类（移民局、使领馆/签证、劳动与工签、学历认证、民事税务、法规公报）
-  - 提供 **官方域名防钓鱼白名单**（`data/official-domains.json`）、**官方新闻 RSS 合集**（`feeds/official-news.opml`）与每周 GitHub Actions 链接巡检
+  - 提供 **官方域名防钓鱼白名单**（`data/official-domains.json`）、**官方新闻 RSS 合集**（`feeds/official-news.opml`）与每日 GitHub Actions 链接巡检
 
 ## 直达入口 · Quick Links
 
